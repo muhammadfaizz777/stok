@@ -1,0 +1,159 @@
+*NEN 4* - rm148k slip
+
+*RW 34* - rm32k siap motor baru (no sahaja rm29.5k)
+*QE 34* - rm33.8k slip
+*VD 37* - rm38.3k siap motor baru (no sahaja rm35.8k)
+*QC 48* - rm29.8k siap motor baru (no sahaja rm27.5k)
+*KE 49* - rm31.5k siap motor baru (no sahaja rm29.5k)
+*TB 73* - rm36.2k siap motor wmoto (no sahaja rm33.5k)
+*PH 74* - rm28.9k siap motor buruk (no sahaja rm28.9k)
+*QE 75* - rm34.9k slip
+*RP 84* - rm31.8k siap motor baru (no sahaja rm29.8k)
+
+*VSH 14* - rm12.5k slip
+*SMY 21* - rm11.5k slip
+*NEN 25* - rm15.9k slip
+*DFU 30* - rm9.5k slip
+*SJW 32* - rm8.5k slip
+*ABS 34* - rm10.6k siap motor baru (no sahaja rm7.9k)
+*JCP 34* - rm11k siap motor baru (no sahaja rm8.5k)
+*JWQ 34* - rm11k siap motor baru (no sahaja rm8.5k)
+*WRB 34* - rm8.9k siap motor (no sahaja rm7.9k)
+*SK 34 G* - rm8k siap motor baru (no sahaja rm5.5k)
+*VSD 35* - rm8.9k slip
+*DFU 36* - rm11.9k slip
+*PSJ 37* - rm7.9k slip
+*TDK 37* - rm8.5k slip
+*VSD 38* - rm11.9k slip
+*SPB 40* - rm7.5k slip
+*PBU 40* - rm8.8k siap motor (no sahaja rm7.5k)
+*TDK 41* - rm8.5k slip
+*VJG 42* - rm11k siap motor sm sport baru (no sahaja rm8.5k)
+*WFW 43* - rm12.6k siap motor baru (no sahaja rm9.9k)
+*VQG 44* - rm16.5k siap motor baru (no sahaja rm13.9k)
+*VRB 44* - rm13.9k slip
+*PQA 46* - rm11.6k siap motor sm sport baru (no sahaja rm8.9k)
+*AHD 47* - rm9.8k siap motor baru (no sahaja rm6.9k)
+*VDC 47* - rm10.6k siap motor wmoto baru (no sahaja rm7.9k)
+*JM 48 J* - rm6.5k slip
+*PBV 49* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
+*WQL 49* - rm11.2k siap motor vmoto baru (no sahaja rm8.5k)
+*BPD 50* - rm10.4k siap motor baru (no sahaja rm7.8k)
+*SMY 50* - rm8.5k slip
+*SPB 51* - rm7.5k slip
+*JG 54 J* - rm6.9k slip
+*JF 54 J* - rm6.9k slip
+*SJW 56* - rm8.5k slip
+*DFU 57* - rm8.5k slip
+*MEK 58* - rm8.9k slip
+*DFU 61* - rm8.9k slip
+*DFT 62* - rm8.5k slip
+*JC 64 J* - rm6.9k slip
+*JMT 64* - rm10.9k siap motor baru (no sahaja rm8.5k)
+*SPB 64* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
+*VFB 65* - rm9.5k siap motor (no sahaja rm7.8k)
+*VMQ 65* - rm9.9k siap motor baru (no sahaja rm7.5k)
+*JM 67 J* - rm6.5k slip
+*VSG 73* - rm8.9k slip
+*VRM 74* - rm10.3k siap motor baru (no sahaja rm7.8k)
+*PPT 74* - rm10.7k siap motor sm sport baru (no sahaja rm7.8k)
+*TDK 75* - rm8.5k slip
+*SPB 78* - rm9.8k slip
+*KDU 82* - rm10.3k siap motor baru (no sahaja rm7.8k)
+*W 83 R* - rm22.5k siap motor kriss second (no sahaja rm19.9k)
+*SJW 86* - rm14.9k slip
+*SMY 94* - rm8.5k slip
+*VSD 95* - rm8.9k slip
+*SPB 97* - rm8.5k slip
+*DFU 98* - rm10.9k slip
+
+*DFN 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
+*BSQ 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
+*BSR 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
+*SJW 777* - rm18.9k slip
+*JB 888 J* - rm75.8k slip
+*BMT 999* - rm22.8k siap motor ev second (no sahaja rm19.8k)
+*TDK 2222* - rm8.5k slip
+*NEN 4444* - rm16.8k slip
+*CCR 4444* - rm9.9k siap motor (no sahaja rm7.9k)
+*JYG 4444* - rm10.4k siap motor baru (no sahaja rm7.9k)
+*JYQ 4444* - rm10.4k siap motor baru (no sahaja rm7.8k)
+
+*CFK 101* - rm3.9k slip
+*TDJ 131* - rm2.9k slip
+*PSJ 141* - rm2.5k slip
+*VSD 151* - rm2.8k slip
+*KGJ 161* - rm2.5k slip
+*SMY 181* - rm2.9k slip
+*JXG 191* - rm6.3k siap motor baru (no sahaja rm3.8k)
+*JL 200 J* - rm3.5k slip
+*VSA 202* - rm3.9k slip
+*SPB 242* - rm2.5k slip
+*RBG 252* - rm2.5k slip
+*PGP 262* - rm7.3k siap motor baru (no sahaja rm4.8k)
+*JG 272 J* - rm2.3k slip
+*KGH 282* - rm2.5k slip
+*WB 292* - rm7.9k siap motor baru (no sahaja rm5.5k)
+*VSB 303* - rm3.8k slip
+*JHP 313* - rm6k siap motor baru (no sahaja rm3.5k)
+*JK 323 J* - rm2.3k slip
+*VSE 343* - rm2.5k slip
+*JF 353 J* - rm2.3k slip
+*SMY 373* - rm2.9k slip
+*QCX 383* - rm2.5k slip
+*SJW 393* - rm2.5k slip
+*KGK 404* - rm3.8k slip
+*QF 412* - rm19.9k slip
+*KGJ 414* - rm2.5k slip
+*RBF 424* - rm2.5k slip
+*QF 434* - rm4.9k slip
+*QPF 454* - rm2.5k slip
+*NEN 474* - rm3.9k slip
+*QF 484* - rm4.9k slip
+*SMY 505* - rm3.8k slip
+*SWQ 515* - rm2.5k slip
+*JK 525 J* - rm2.3k slip
+*RBF 535* - rm2.5k slip
+*PR 545* - rm4.9k geran
+*MEK 554* - rm3.9k slip
+*VRT 565* - rm2.5k slip
+*TDJ 575* - rm2.5k slip
+*SJV 636* - rm2.5k slip
+*SJS 646* - rm3.9k slip
+*JYM 646* - rm5.9k siap motor baru (no sahaja rm3.5k)
+*KGJ 676* - rm2.5k slip
+*DFU 696* - rm2.5k slip
+*VSH 700* - rm2.8k slip
+*DFU 707* - rm2.9k slip
+*QF 747* - rm4.9k slip
+*SPB 757* - rm2.5k slip
+*TDJ 797* - rm2.5k slip
+*KGC 805* - rm6.6k siap motor sm sport baru (no sahaja rm3.9k)
+*VSH 858* - rm3.5k slip
+*JDJ 898* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
+*RBG 909* - rm3.5k slip
+*SPB 919* - rm2.8k slip
+*KGJ 949* - rm2.5k slip
+*VSH 989* - rm3.9k slip
+*DDP 1001* - rm6.3k siap motor baru (no sahaja rm3.8k)
+*QF 4124* - rm8.8k slip
+*QF 4155* - rm3.9k slip
+
+*CFK 2000* - rm2.5k slip
+*CFK 3000* - rm2.9k slip
+*SPB 4000* - rm2.5k slip
+*PSJ 5000* - rm2.5k slip
+*NEN 6000* - rm3.9k slip
+*JL 6000 J* - rm2.5k slip
+*DFU 7000* - rm2.8k slip
+*DFU 9000* - rm2.9k slip
+
+*KK 245* - rm5.9k geran
+*D 3452* - rm3.9k geran
+*AAA 3461* - rm2.9k geran
+*CDU 6655* - rm4.4k siap motor baru (no sahaja rm1.9k)
+*CDS 7733* - rm4.4k siap motor baru (no sahaja rm1.9k)
+*DD 9433* - rm5.9k siap motor honda bulat (no sahaja rm4.9k)
+
+*SJQ 8055* - rm6.5k siap motor baru (no sahaja rm4.5k)
+*MEK 8481* - rm4.5k slip
