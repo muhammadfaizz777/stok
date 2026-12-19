@@ -37,6 +37,8 @@ button,input{font:inherit;color:inherit}
 .kom b{color:var(--y)}
 .tc{margin-top:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--y);border-radius:12px;padding:12px 14px}
 .tc h2{margin:0 0 6px;font-size:16px;font-weight:800}
+.tc.c li:nth-child(n+3){display:none}
+.tcb{margin-top:8px;border:0;background:none;color:var(--y);font-weight:800;font-size:14px;padding:6px 0;min-height:36px;cursor:pointer}
 .tc ol{margin:0;padding-left:20px;font-size:14px;display:grid;gap:4px}
 .lt{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:12px}
 .lt h2{margin:0;padding:12px 14px 10px;font-size:17px;font-weight:800}
@@ -57,14 +59,14 @@ button,input{font:inherit;color:inherit}
       <div><small>Sebarang urusan hubungi Faizz</small><b>011-7575 7575</b></div>
       <a class="btn wg" href="https://wa.me/601175757575" target="_blank" rel="noopener">WhatsApp</a>
     </section>
-    <section class="tc" aria-labelledby="tcT"><h2 id="tcT">Terma &amp; Syarat</h2><ol>
+    <section class="tc c" id="tc" aria-labelledby="tcT"><h2 id="tcT">Terma &amp; Syarat</h2><ol>
       <li>Harga untuk ejen telah dinyatakan di setiap paparan nombor plat dan harga adalah tetap</li>
       <li>Ejen dibenarkan untuk markup harga lebih tinggi daripada harga iklan</li>
       <li>Ejen bebas untuk memberi seberapa banyak harga diskaun dari harga iklan (dengan syarat ejen tetap membayar jumlah harga ejen yang sudah ditetapkan kepada pihak Mfaizz Plate)</li>
       <li>Segala urusan dengan customer mestilah 100% diuruskan oleh ejen</li>
       <li>Ejen dibenarkan untuk lock nombor plat dengan deposit minimum RM1,000 (harga plate RM20,000 ke bawah) dan RM3,000 (harga plate RM20,000 ke atas)</li>
       <li>Deposit boleh bertahan dalam tempoh masa maksimum 2 minggu sahaja (kegagalan pembayaran penuh dalam tempoh ditetapkan akan mengakibatkan deposit burn)</li>
-    </ol></section>
+    </ol><button type="button" class="tcb" id="tcBtn" aria-expanded="false">Tunjuk semua ▾</button></section>
     <section class="lt"><h2>List terkini <small id="ltAt"></small></h2>
       <div class="ltg">
         <button type="button" data-lt="0" aria-label="Buka list terkini 1"><img id="lt1" alt="List terkini 1"></button>
@@ -264,6 +266,7 @@ let WA = '';
 fetch('./wa.txt', {cache: 'no-cache'}).then(x => x.ok ? x.text() : '').then(t => { WA = t.trim(); }).catch(() => {});
 $('waCopy').addEventListener('click', () => WA ? clip(WA, 'List dah di-copy') : toast('List belum ada'));
 
+$('tcBtn').addEventListener('click', () => { const c = $('tc').classList.toggle('c'); $('tcBtn').textContent = c ? 'Tunjuk semua ▾' : 'Tutup ▴'; $('tcBtn').setAttribute('aria-expanded', String(!c)); });
 $('q').addEventListener('input', () => { limit = 60; render(); });
 $('f').addEventListener('submit', e => { e.preventDefault(); $('q').blur(); });
 const kbDown = e => { const q = $('q'); if (document.activeElement === q && !$('f').contains(e.target)) q.blur(); };
