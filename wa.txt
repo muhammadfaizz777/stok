@@ -113,7 +113,6 @@
 *JK 525 J* - rm2.3k slip
 *RBF 535* - rm2.5k slip
 *PR 545* - rm4.9k geran
-*MEK 554* - rm3.9k slip
 *VRT 565* - rm2.5k slip
 *TDJ 575* - rm2.5k slip
 *SJV 636* - rm2.5k slip
