@@ -80,7 +80,6 @@
 *TDJ 131* - rm2.9k slip
 *PSJ 141* - rm2.5k slip
 *VSD 151* - rm2.8k slip
-*KGJ 161* - rm2.5k slip
 *SMY 181* - rm2.9k slip
 *JXG 191* - rm6.3k siap motor baru (no sahaja rm3.8k)
 *JL 200 J* - rm3.5k slip
