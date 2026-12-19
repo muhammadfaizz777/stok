@@ -144,7 +144,6 @@
 *NEN 6000* - rm3.9k slip
 *JL 6000 J* - rm2.5k slip
 *DFU 7000* - rm2.8k slip
-*DFU 9000* - rm2.9k slip
 
 *KK 245* - rm5.9k geran
 *D 3452* - rm3.9k geran
