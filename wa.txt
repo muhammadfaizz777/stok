@@ -33,7 +33,6 @@
 *MDK 44* - rm15.3k siap motor sm sport baru (no sahaja rm12.8k)
 *VQG 44* - rm16.5k siap motor baru (no sahaja rm13.9k)
 *VRB 44* - rm13.9k slip
-*VSJ 46* - rm8.9k slip
 *AHD 47* - rm9.8k siap motor baru (no sahaja rm6.9k)
 *VDC 47* - rm10.6k siap motor wmoto baru (no sahaja rm7.9k)
 *JM 48 J* - rm6.5k slip
