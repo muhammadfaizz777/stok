@@ -146,7 +146,7 @@ main{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0
     <button class="chip" data-f="A" type="button">Available <span class="cc a" id="cA">0</span></button>
     <button class="chip" data-f="L" type="button">Lock <span class="cc l" id="cL">0</span></button>
     <button class="chip" data-f="ALL" type="button">Semua <span class="cc" id="cT">0</span></button>
-    <span class="sbg"><button type="button" class="chip sbt" id="sortBy">Baru → lama</button><button type="button" class="chip sbt" id="sortOld">Lama → baru</button></span>
+    <span class="sbg"><button type="button" class="chip sbt" id="sortBy">Baru → lama</button></span>
   </div>
   <p class="res" id="res"></p>
   <div class="list" id="list"></div>
@@ -209,7 +209,7 @@ function render(){
   let rows = ROWS.filter(r => filter === 'ALL' || r.st === filter);
   if (cat !== 'all') rows = rows.filter(r => cat === 'nm' ? NAMA.includes(r.key) : cat === 'kl' ? (r.key.match(/[A-Z]/g) || []).length <= 2 : (r.key.match(/\d/g) || []).length === +cat);
   if (q) rows = /^\d+$/.test(q) ? rows.filter(r => r.num === +q) : rows.filter(r => r.key.includes(q));
-  $('sortBy').classList.toggle('on', sortNew); $('sortOld').classList.toggle('on', sortOld);
+  $('sortBy').classList.toggle('on', sortNew);
   rows.sort(sortNew ? (a, b) => b.idx - a.idx : sortOld ? (a, b) => a.idx - b.idx : (a, b) => a.num - b.num || a.key.localeCompare(b.key));
   const lbl = {A:'available', L:'lock', ALL:'semua'}[filter] + (cat === 'all' ? '' : cat === 'nm' ? ' nama' : cat === 'kl' ? ' klasik' : ' ' + cat + ' digit');
   const sl = sortNew ? ' (terbaru → lama)' : sortOld ? ' (lama → terbaru)' : '';
@@ -289,7 +289,6 @@ $('cats').addEventListener('click', e => { const b = e.target.closest('[data-c]'
 document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => { filter = b.dataset.f; limit = 60; render(); }));
 $('more').addEventListener('click', () => { limit += 60; render(); });
 $('sortBy').addEventListener('click', () => { sortNew = !sortNew; if (sortNew) sortOld = false; limit = 60; render(); });
-$('sortOld').addEventListener('click', () => { sortOld = !sortOld; if (sortOld) sortNew = false; limit = 60; render(); });
 
 fetch('./agen.json', {cache: 'no-cache'}).then(x => x.ok ? x.json() : null).then(j => { if (j) load(j); else $('fresh').textContent = 'Data tak dapat dimuat'; }).catch(() => { $('fresh').textContent = 'Data tak dapat dimuat'; });
 }
