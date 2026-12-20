@@ -12,6 +12,7 @@
 
 *VSH 14* - rm12.5k slip
 *SMY 21* - rm11.5k slip
+*VSJ 24* - rm9.9k slip
 *NEN 25* - rm15.9k slip
 *BJR 31* - rm12.2k siap motor sm sport baru (no sahaja rm9.5k)
 *SJW 32* - rm8.5k slip
@@ -33,6 +34,7 @@
 *MDK 44* - rm15.3k siap motor sm sport baru (no sahaja rm12.8k)
 *VQG 44* - rm16.5k siap motor baru (no sahaja rm13.9k)
 *VRB 44* - rm13.9k slip
+*VSJ 46* - rm8.9k slip
 *AHD 47* - rm9.8k siap motor baru (no sahaja rm6.9k)
 *VDC 47* - rm10.6k siap motor wmoto baru (no sahaja rm7.9k)
 *JM 48 J* - rm6.5k slip
@@ -47,6 +49,7 @@
 *DFU 57* - rm8.5k slip
 *MEK 58* - rm8.9k slip
 *DFU 61* - rm8.9k slip
+*VSJ 61* - rm8.9k slip
 *DFT 62* - rm8.5k slip
 *JC 64 J* - rm6.9k slip
 *JMT 64* - rm10.9k siap motor baru (no sahaja rm8.5k)
@@ -58,7 +61,9 @@
 *VRM 74* - rm10.3k siap motor baru (no sahaja rm7.8k)
 *PPT 74* - rm10.7k siap motor sm sport baru (no sahaja rm7.8k)
 *TDK 75* - rm8.5k slip
+*VSJ 76* - rm8.9k slip
 *SPB 78* - rm9.8k slip
+*VSJ 80* - rm9.5k slip
 *KDU 82* - rm10.3k siap motor baru (no sahaja rm7.8k)
 *SJW 86* - rm14.9k slip
 *SMY 94* - rm8.5k slip
@@ -115,6 +120,7 @@
 *PR 545* - rm4.9k geran
 *VRT 565* - rm2.5k slip
 *TDJ 575* - rm2.5k slip
+*VSJ 606* - rm2.8k slip
 *SJV 636* - rm2.5k slip
 *SJS 646* - rm3.9k slip
 *JYM 646* - rm5.9k siap motor baru (no sahaja rm3.5k)
@@ -136,6 +142,7 @@
 *QF 4124* - rm8.8k slip
 *QF 4155* - rm3.9k slip
 
+*VSJ 1000* - rm2.8k slip
 *CFK 2000* - rm2.5k slip
 *CFK 3000* - rm2.9k slip
 *SPB 4000* - rm2.5k slip
