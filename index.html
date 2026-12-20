@@ -99,6 +99,9 @@ main{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0
 .chip.sbt::before{content:'⇅';font-size:12px;line-height:1}
 .chip.sbt.on{background:var(--y);color:var(--yink);border-style:solid;border-color:var(--y)}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.cat{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:7px 12px;font-size:14px;font-weight:700;cursor:pointer;min-height:38px}
+.cat.on{background:var(--y);color:var(--yink);border-color:var(--y)}
 .res{font-size:14px;color:var(--mut);margin:6px 0 10px}
 .list{display:grid;gap:10px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:10px}
@@ -138,6 +141,7 @@ main{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0
     <span class="qw"><svg class="qi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" placeholder="Cari nombor / huruf" autocomplete="off" aria-label="Cari plat" enterkeyhint="search"></span>
     <button type="button" id="clr" aria-label="Kosongkan carian">✕</button>
   </form>
+  <div class="cats" id="cats" role="group" aria-label="Kategori nombor"><button type="button" class="cat on" data-c="all">Semua</button><button type="button" class="cat" data-c="1">1 Digit</button><button type="button" class="cat" data-c="2">2 Digit</button><button type="button" class="cat" data-c="3">3 Digit</button><button type="button" class="cat" data-c="4">4 Digit</button><button type="button" class="cat" data-c="kl">Klasik</button></div>
   <div class="bar">
     <button class="chip" data-f="A" type="button">Available <span class="cc a" id="cA">0</span></button>
     <button class="chip" data-f="L" type="button">Lock <span class="cc l" id="cL">0</span></button>
@@ -170,7 +174,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const num = a => +String(a).replace(/[^\d.]/g, '') || 0;
 const rm0 = n => 'RM' + Math.round(n).toLocaleString('en-MY');
 const TEL = '011-75757575';
-let ROWS = [], filter = 'A', limit = 60, sortNew = false, sortOld = false;
+let ROWS = [], filter = 'A', limit = 60, sortNew = false, sortOld = false, cat = 'all';
 
 // Komisen = diskaun full payment (ikut harga nombor sahaja; stok lebih sebulan guna kadar kedua)
 const FT = [[3000, 500, 600], [10000, 800, 1000], [20000, 1000, 1500], [40000, 1500, 2000]];
@@ -201,10 +205,11 @@ function render(){
   document.querySelectorAll('[data-f]').forEach(b => b.classList.toggle('on', b.dataset.f === filter));
   const q = $('q').value.toUpperCase().replace(/\s+/g, '');
   let rows = ROWS.filter(r => filter === 'ALL' || r.st === filter);
+  if (cat !== 'all') rows = rows.filter(r => cat === 'kl' ? (r.key.match(/[A-Z]/g) || []).length <= 2 : (r.key.match(/\d/g) || []).length === +cat);
   if (q) rows = /^\d+$/.test(q) ? rows.filter(r => r.num === +q) : rows.filter(r => r.key.includes(q));
   $('sortBy').classList.toggle('on', sortNew); $('sortOld').classList.toggle('on', sortOld);
   rows.sort(sortNew ? (a, b) => b.idx - a.idx : sortOld ? (a, b) => a.idx - b.idx : (a, b) => a.num - b.num || a.key.localeCompare(b.key));
-  const lbl = {A:'available', L:'lock', ALL:'semua'}[filter];
+  const lbl = {A:'available', L:'lock', ALL:'semua'}[filter] + (cat === 'all' ? '' : cat === 'kl' ? ' klasik' : ' ' + cat + ' digit');
   const sl = sortNew ? ' (terbaru → lama)' : sortOld ? ' (lama → terbaru)' : '';
   $('res').textContent = rows.length + ' plat ' + lbl + sl + (q ? ' untuk "' + $('q').value.trim().toUpperCase() + '"' : '');
   const shown = rows.slice(0, limit);
@@ -277,6 +282,8 @@ const kbDown = e => { const q = $('q'); if (document.activeElement === q && !$('
 document.addEventListener('touchstart', kbDown, {passive: true});
 document.addEventListener('mousedown', kbDown);
 $('clr').addEventListener('click', () => { $('q').value = ''; limit = 60; render(); $('q').focus(); });
+
+$('cats').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; cat = b.dataset.c; limit = 60; $('cats').querySelectorAll('[data-c]').forEach(x => x.classList.toggle('on', x === b)); render(); });
 document.querySelectorAll('[data-f]').forEach(b => b.addEventListener('click', () => { filter = b.dataset.f; limit = 60; render(); }));
 $('more').addEventListener('click', () => { limit += 60; render(); });
 $('sortBy').addEventListener('click', () => { sortNew = !sortNew; if (sortNew) sortOld = false; limit = 60; render(); });
