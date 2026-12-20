@@ -113,6 +113,7 @@
 *QPF 454* - rm2.5k slip
 *NEN 474* - rm3.9k slip
 *QF 484* - rm4.9k slip
+*VSJ 484* - rm2.5k slip
 *SMY 505* - rm3.8k slip
 *SWQ 515* - rm2.5k slip
 *JK 525 J* - rm2.3k slip
