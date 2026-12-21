@@ -5,7 +5,6 @@
 *VD 37* - rm38.3k siap motor baru (no sahaja rm35.8k)
 *QC 48* - rm29.8k siap motor baru (no sahaja rm27.5k)
 *KE 49* - rm31.5k siap motor baru (no sahaja rm29.5k)
-*TB 73* - rm36.2k siap motor wmoto (no sahaja rm33.5k)
 *PH 74* - rm28.9k siap motor buruk (no sahaja rm28.9k)
 *QE 75* - rm34.9k slip
 *RP 84* - rm31.8k siap motor baru (no sahaja rm29.8k)
@@ -62,7 +61,6 @@
 *KDU 82* - rm10.3k siap motor baru (no sahaja rm7.8k)
 *SJW 86* - rm14.9k slip
 *SMY 94* - rm8.5k slip
-*VSD 95* - rm8.9k slip
 *SPB 97* - rm8.5k slip
 *DFU 98* - rm10.9k slip
 
