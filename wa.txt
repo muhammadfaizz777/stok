@@ -52,7 +52,6 @@
 *SPB 64* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
 *VFB 65* - rm9.5k siap motor (no sahaja rm7.8k)
 *JM 67 J* - rm6.5k slip
-*JJX 70* - rm12.9k siap motor sm sport baru (no sahaja rm9.9k)
 *VSG 73* - rm8.9k slip
 *VRM 74* - rm10.3k siap motor baru (no sahaja rm7.8k)
 *PPT 74* - rm10.7k siap motor sm sport baru (no sahaja rm7.8k)
