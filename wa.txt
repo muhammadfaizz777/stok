@@ -53,7 +53,6 @@
 *JMT 64* - rm10.9k siap motor baru (no sahaja rm8.5k)
 *SPB 64* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
 *VFB 65* - rm9.5k siap motor (no sahaja rm7.8k)
-*VMQ 65* - rm9.9k siap motor baru (no sahaja rm7.5k)
 *JM 67 J* - rm6.5k slip
 *VSG 73* - rm8.9k slip
 *VRM 74* - rm10.3k siap motor baru (no sahaja rm7.8k)
@@ -70,7 +69,6 @@
 *DFU 98* - rm10.9k slip
 
 *DFN 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
-*BSQ 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
 *BSR 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
 *SJW 777* - rm18.9k slip
 *JB 888 J* - rm75.8k slip
