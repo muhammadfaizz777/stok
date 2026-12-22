@@ -126,6 +126,9 @@ main{max-width:820px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0
 .km small{display:block;font-size:12px;color:var(--mut)}
 .km b{font:400 22px/1.15 "Archivo Black",Inter,sans-serif;color:#5fe39a}
 .km span{font-size:12px;color:var(--mut)}
+.km.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.km.two b{font-size:20px}
+.km .kt{grid-column:1/-1;font:700 12px Inter,sans-serif;font-style:normal;color:#5fe39a;letter-spacing:.3px;margin-bottom:-4px}
 .km.x b{font:800 15px Inter,sans-serif;color:var(--y)}
 .acts{display:flex;flex-wrap:wrap;gap:6px}
 .cp{border:1px solid var(--line);background:transparent;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600;cursor:pointer;min-height:40px}
@@ -181,6 +184,7 @@ let ROWS = [], filter = 'A', limit = 60, sortNew = false, sortOld = false, cat =
 // Komisen = diskaun full payment (ikut harga nombor sahaja; stok lebih sebulan guna kadar kedua)
 const FT = [[3000, 500, 600], [10000, 800, 1000], [20000, 1000, 1500], [40000, 1500, 2000]];
 const noVal = r => { const v = num(r.no); return /\dk\b/i.test(r.no || '') ? v * 1000 : v; };
+const mtVal = r => { const v = num(r.mt); return /\dk\b/i.test(r.mt || '') ? v * 1000 : v; };
 function komOf(r){
   if (r.st !== 'A') return null;
   const p = noVal(r); if (!p) return null;
@@ -234,7 +238,9 @@ function card(r, i){
     + '<div class="meta">' + meta + '</div>';
   const k = komOf(r);
   if (k) h += k.none ? '<div class="km x"><div><small>Harga ejen</small><b>Rujuk Faizz</b></div></div>'
-    : '<div class="km"><div><small>Harga ejen (nombor sahaja)</small><b>' + rm0(noVal(r) - k.a) + '</b></div></div>';
+    : (mtVal(r)
+      ? '<div class="km two"><i class="kt">Harga ejen</i><div><small>Nombor sahaja</small><b>' + rm0(noVal(r) - k.a) + '</b></div><div><small>Sekali motor</small><b>' + rm0(mtVal(r) - k.a) + '</b></div></div>'
+      : '<div class="km"><div><small>Harga ejen (nombor sahaja)</small><b>' + rm0(noVal(r) - k.a) + '</b></div></div>');
   if (r.st !== 'A') return h + '</div>';
   const slip = r.kind !== 'm' && r.kind !== 'v' && noVal(r) > 0;
   return h + '<div class="acts"><button class="cp" type="button" data-i="' + i + '" data-k="p">Copy harga</button>'
