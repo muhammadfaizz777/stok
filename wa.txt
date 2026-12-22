@@ -7,6 +7,7 @@
 *PH 74* - rm28.9k siap motor buruk (no sahaja rm28.9k)
 *QE 75* - rm34.9k slip
 *RP 84* - rm31.8k siap motor baru (no sahaja rm29.8k)
+*MQ 89* - rm39.9k siap motor dy90 second (no sahaja rm38.8k)
 
 *VSH 14* - rm12.5k slip
 *SMY 21* - rm11.5k slip
@@ -35,7 +36,6 @@
 *JM 48 J* - rm6.5k slip
 *PBV 49* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
 *WQL 49* - rm11.2k siap motor vmoto baru (no sahaja rm8.5k)
-*BPD 50* - rm10.4k siap motor baru (no sahaja rm7.8k)
 *SMY 50* - rm8.5k slip
 *SPB 51* - rm7.5k slip
 *JG 54 J* - rm6.9k slip
