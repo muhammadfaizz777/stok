@@ -118,7 +118,6 @@
 *JYM 646* - rm5.9k siap motor baru (no sahaja rm3.5k)
 *KGJ 676* - rm2.5k slip
 *DFU 696* - rm2.5k slip
-*VSH 700* - rm2.8k slip
 *DFU 707* - rm2.9k slip
 *QF 747* - rm4.9k slip
 *SPB 757* - rm2.5k slip
