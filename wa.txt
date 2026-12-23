@@ -37,7 +37,6 @@
 *JM 48 J* - rm6.5k slip
 *PBV 49* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
 *WQL 49* - rm11.2k siap motor vmoto baru (no sahaja rm8.5k)
-*SMY 50* - rm8.5k slip
 *SPB 51* - rm7.5k slip
 *JG 54 J* - rm6.9k slip
 *JF 54 J* - rm6.9k slip
