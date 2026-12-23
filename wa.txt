@@ -9,6 +9,7 @@
 *RP 84* - rm31.8k siap motor baru (no sahaja rm29.8k)
 
 *VSH 14* - rm12.5k slip
+*BHM 15* - rm16.4k siap motor sm sport baru (no sahaja rm13.9k)
 *SMY 21* - rm11.5k slip
 *VSJ 24* - rm9.9k slip
 *NEN 25* - rm15.9k slip
