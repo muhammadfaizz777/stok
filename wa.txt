@@ -4,7 +4,7 @@
 *QE 34* - rm33.8k slip
 *VD 37* - rm38.3k siap motor baru (no sahaja rm35.8k)
 *QC 48* - rm29.8k siap motor baru (no sahaja rm27.5k)
-*PQ 54* - rm30.8k siap motor sm sport (no sahaja rm28.8k)
+*PQ 54* - rm30.8k siap motor sm sport baru (no sahaja rm28.8k)
 *PH 74* - rm28.9k siap motor buruk (no sahaja rm28.9k)
 *QE 75* - rm34.9k slip
 *RP 84* - rm31.8k siap motor baru (no sahaja rm29.8k)
