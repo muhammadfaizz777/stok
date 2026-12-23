@@ -4,6 +4,7 @@
 *QE 34* - rm33.8k slip
 *VD 37* - rm38.3k siap motor baru (no sahaja rm35.8k)
 *QC 48* - rm29.8k siap motor baru (no sahaja rm27.5k)
+*PQ 54* - rm30.8k siap motor sm sport (no sahaja rm28.8k)
 *PH 74* - rm28.9k siap motor buruk (no sahaja rm28.9k)
 *QE 75* - rm34.9k slip
 *RP 84* - rm31.8k siap motor baru (no sahaja rm29.8k)
@@ -55,6 +56,7 @@
 *PPT 74* - rm10.7k siap motor sm sport baru (no sahaja rm7.8k)
 *TDK 75* - rm8.5k slip
 *VSJ 76* - rm8.9k slip
+*WWH 76* - rm12.4k siap motor aveta dy115 baru (no sahaja rm9.9k)
 *SPB 78* - rm9.8k slip
 *VSJ 80* - rm9.5k slip
 *KDU 82* - rm10.3k siap motor baru (no sahaja rm7.8k)
