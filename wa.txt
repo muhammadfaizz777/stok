@@ -64,7 +64,6 @@
 *SPB 97* - rm8.5k slip
 *DFU 98* - rm10.9k slip
 
-*VDY 333* - rm19.9k siap motor sm sport baru (no sahaja rm17.8k)
 *DFN 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
 *BSR 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
 *SJW 777* - rm18.9k slip
