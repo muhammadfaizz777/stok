@@ -230,12 +230,14 @@ function render(){
 
 function card(r, i){
   const stl = {A:'AVAILABLE', L:'LOCK'}[r.st];
+  const car = r.kind === 'm' && /^pada kereta/i.test(r.motor);
   const meta = '<span class="tag">' + (r.kind === 'm' ? 'Motor: ' + esc(r.motor) : r.kind === 's' ? 'Slip (unregister)' : r.kind === 'v' ? 'Geran (VOC), tiada motor' : 'Tiada motor') + '</span>';
   let h = '<div class="card"><div class="row1"><span class="plate">' + esc(r.plate) + '</span><span class="st ' + r.st + '">' + stl + '</span></div>'
     + '<div class="ph">Harga iklan</div><div class="prices"><div class="p hi"><small>Nombor sahaja</small><b>' + esc(r.no || '-') + '</b></div>'
     + (r.kind === 's' && !r.mt ? '<div class="p inf"><small>Tambahan</small><span>K1B2<b>+RM780</b></span><span>Motor second<b>+RM755</b></span><span>Kereta second<b>+RM855</b></span></div></div>'
+      : car ? '<div class="p"><small>Sudah daftar</small><b>Pada kereta</b></div></div>'
       : '<div class="p"><small>Sekali motor</small><b>' + esc(r.mt || '-') + '</b></div></div>')
-    + '<div class="meta">' + meta + '</div>';
+    + (car ? '' : '<div class="meta">' + meta + '</div>');
   const k = komOf(r);
   if (k) h += k.none ? '<div class="km x"><div><small>Harga ejen</small><b>Rujuk Faizz</b></div></div>'
     : (mtVal(r)
