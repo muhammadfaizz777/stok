@@ -41,6 +41,7 @@
 *JG 54 J* - rm6.9k slip
 *JF 54 J* - rm6.9k slip
 *SJW 56* - rm8.5k slip
+*BHB 57* - rm17.8k no sahaja (sudah daftar, pada kereta)
 *DFU 57* - rm8.5k slip
 *MEK 58* - rm8.9k slip
 *DFU 61* - rm8.9k slip
