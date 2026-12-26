@@ -147,7 +147,6 @@
 *AAA 3461* - rm2.9k geran
 *CDU 6655* - rm4.4k siap motor baru (no sahaja rm1.9k)
 *CDS 7733* - rm4.4k siap motor baru (no sahaja rm1.9k)
-*DD 9433* - rm5.9k siap motor honda bulat (no sahaja rm4.9k)
 
 *MEK 8481* - rm4.5k slip
 
