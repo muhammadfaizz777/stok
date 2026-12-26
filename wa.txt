@@ -45,6 +45,7 @@
 *MEK 58* - rm8.9k slip
 *DFU 61* - rm8.9k slip
 *VSJ 61* - rm8.9k slip
+*BQT 64* - rm10.5k siap motor sm sport baru (no sahaja rm7.8k)
 *JC 64 J* - rm6.9k slip
 *JMT 64* - rm10.9k siap motor baru (no sahaja rm8.5k)
 *SPB 64* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
