@@ -22,7 +22,6 @@
 *SK 34 G* - rm8k siap motor baru (no sahaja rm5.5k)
 *VSD 35* - rm8.9k slip
 *PSJ 37* - rm7.9k slip
-*TDK 37* - rm8.5k slip
 *VSD 38* - rm11.9k slip
 *SPB 40* - rm7.5k slip
 *PBU 40* - rm8.8k siap motor (no sahaja rm7.5k)
