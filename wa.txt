@@ -31,7 +31,6 @@
 *VQG 44* - rm16.5k siap motor baru (no sahaja rm13.9k)
 *VRB 44* - rm13.9k slip
 *AHD 47* - rm9.8k siap motor baru (no sahaja rm6.9k)
-*VDC 47* - rm10.6k siap motor wmoto baru (no sahaja rm7.9k)
 *JM 48 J* - rm6.5k slip
 *PBV 49* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
 *WQL 49* - rm11.2k siap motor vmoto baru (no sahaja rm8.5k)
@@ -51,7 +50,6 @@
 *VFB 65* - rm9.5k siap motor (no sahaja rm7.8k)
 *JM 67 J* - rm6.5k slip
 *VSG 73* - rm8.9k slip
-*VRM 74* - rm10.3k siap motor baru (no sahaja rm7.8k)
 *PPT 74* - rm10.7k siap motor sm sport baru (no sahaja rm7.8k)
 *TDK 75* - rm8.5k slip
 *VSJ 76* - rm8.9k slip
@@ -119,7 +117,6 @@
 *KGJ 676* - rm2.5k slip
 *DFU 696* - rm2.5k slip
 *DFU 707* - rm2.9k slip
-*QF 747* - rm4.9k slip
 *SPB 757* - rm2.5k slip
 *TDJ 797* - rm2.5k slip
 *KGC 805* - rm6.6k siap motor sm sport baru (no sahaja rm3.9k)
