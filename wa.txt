@@ -116,6 +116,7 @@
 *KGJ 676* - rm2.5k slip
 *DFU 696* - rm2.5k slip
 *DFU 707* - rm2.9k slip
+*QF 747* - rm4.9k slip
 *SPB 757* - rm2.5k slip
 *TDJ 797* - rm2.5k slip
 *KGC 805* - rm6.6k siap motor sm sport baru (no sahaja rm3.9k)
