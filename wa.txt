@@ -121,7 +121,6 @@
 *TDJ 797* - rm2.5k slip
 *KGC 805* - rm6.6k siap motor sm sport baru (no sahaja rm3.9k)
 *VSH 858* - rm3.5k slip
-*JDJ 898* - rm9.6k siap motor sm sport baru (no sahaja rm6.9k)
 *RBG 909* - rm3.5k slip
 *SPB 919* - rm2.8k slip
 *KGJ 949* - rm2.5k slip
