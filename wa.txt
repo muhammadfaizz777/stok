@@ -52,7 +52,6 @@
 *VSG 73* - rm8.9k slip
 *PPT 74* - rm10.7k siap motor sm sport baru (no sahaja rm7.8k)
 *TDK 75* - rm8.5k slip
-*VSJ 76* - rm8.9k slip
 *SPB 78* - rm9.8k slip
 *VSJ 80* - rm9.5k slip
 *KDU 82* - rm10.3k siap motor baru (no sahaja rm7.8k)
