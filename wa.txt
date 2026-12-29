@@ -13,6 +13,7 @@
 *BHM 15* - rm16.4k siap motor sm sport baru (no sahaja rm13.9k)
 *PAX 19* - rm19.5k siap motor sm sport baru (no sahaja rm16.8k)
 *SMY 21* - rm11.5k slip
+*PGJ 24* - rm9.5k siap motor sm sport second (no sahaja rm8.5k)
 *NEN 25* - rm15.9k slip
 *BJR 31* - rm12.2k siap motor sm sport baru (no sahaja rm9.5k)
 *SJW 32* - rm8.5k slip
