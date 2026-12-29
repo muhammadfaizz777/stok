@@ -11,6 +11,7 @@
 
 *VSH 14* - rm12.5k slip
 *BHM 15* - rm16.4k siap motor sm sport baru (no sahaja rm13.9k)
+*PAX 19* - rm19.5k siap motor sm sport baru (no sahaja rm16.8k)
 *SMY 21* - rm11.5k slip
 *NEN 25* - rm15.9k slip
 *BJR 31* - rm12.2k siap motor sm sport baru (no sahaja rm9.5k)
@@ -24,6 +25,7 @@
 *VSD 38* - rm11.9k slip
 *SPB 40* - rm7.5k slip
 *TDK 41* - rm8.5k slip
+*NBL 42* - rm10.6k siap motor sm sport baru (no sahaja rm7.9k)
 *VJG 42* - rm11k siap motor sm sport baru (no sahaja rm8.5k)
 *WFW 43* - rm12.6k siap motor baru (no sahaja rm9.9k)
 *VQG 44* - rm16.5k siap motor baru (no sahaja rm13.9k)
@@ -55,6 +57,7 @@
 *VSJ 80* - rm9.5k slip
 *KDU 82* - rm10.3k siap motor baru (no sahaja rm7.8k)
 *SJW 86* - rm14.9k slip
+*PDU 92* - rm10.6k siap motor sm sport baru (no sahaja rm7.9k)
 *SMY 94* - rm8.5k slip
 *SPB 97* - rm8.5k slip
 *DFU 98* - rm10.9k slip
@@ -142,4 +145,3 @@
 *CDS 7733* - rm4.4k siap motor baru (no sahaja rm1.9k)
 
 *MEK 8481* - rm4.5k slip
-
