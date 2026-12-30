@@ -89,7 +89,6 @@
 *VSE 343* - rm2.5k slip
 *JF 353 J* - rm2.3k slip
 *SMY 373* - rm2.9k slip
-*QCX 383* - rm2.5k slip
 *SJW 393* - rm2.5k slip
 *KGK 404* - rm3.8k slip
 *QF 412* - rm19.9k slip
