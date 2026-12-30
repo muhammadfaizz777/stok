@@ -15,6 +15,7 @@
 *SMY 21* - rm11.5k slip
 *PGJ 24* - rm9.5k siap motor sm sport second (no sahaja rm8.5k)
 *NEN 25* - rm15.9k slip
+*VSK 30* - rm10.9k slip
 *BFU 31* - rm11.6k siap motor sm sport baru (no sahaja rm8.9k)
 *BJR 31* - rm12.2k siap motor sm sport baru (no sahaja rm9.5k)
 *SJW 32* - rm8.5k slip
@@ -53,7 +54,9 @@
 *TDK 75* - rm8.5k slip
 *AHP 76* - rm10.5k siap motor sm sport baru (no sahaja rm7.9k)
 *SPB 78* - rm9.8k slip
+*NDK 79* - rm11.5k siap motor honda vario 150 2021 (no sahaja rm8.5k)
 *KDU 82* - rm10.3k siap motor baru (no sahaja rm7.8k)
+*VSK 84* - rm8.5k slip
 *SJW 86* - rm14.9k slip
 *PDU 92* - rm10.6k siap motor sm sport baru (no sahaja rm7.9k)
 *SMY 94* - rm8.5k slip
@@ -106,6 +109,7 @@
 *VRT 565* - rm2.5k slip
 *TDJ 575* - rm2.5k slip
 *VSJ 606* - rm2.8k slip
+*VSK 616* - rm2.8k slip
 *SJV 636* - rm2.5k slip
 *SJS 646* - rm3.9k slip
 *JYM 646* - rm5.9k siap motor baru (no sahaja rm3.5k)
@@ -116,6 +120,7 @@
 *SPB 757* - rm2.5k slip
 *TDJ 797* - rm2.5k slip
 *KGC 805* - rm6.6k siap motor sm sport baru (no sahaja rm3.9k)
+*VSK 805* - rm4.8k slip
 *VSH 858* - rm3.5k slip
 *RBG 909* - rm3.5k slip
 *SPB 919* - rm2.8k slip
