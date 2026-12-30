@@ -26,7 +26,6 @@
 *VSD 38* - rm11.9k slip
 *SPB 40* - rm7.5k slip
 *TDK 41* - rm8.5k slip
-*NBL 42* - rm10.6k siap motor sm sport baru (no sahaja rm7.9k)
 *VJG 42* - rm11k siap motor sm sport baru (no sahaja rm8.5k)
 *WFW 43* - rm12.6k siap motor baru (no sahaja rm9.9k)
 *VQG 44* - rm16.5k siap motor baru (no sahaja rm13.9k)
