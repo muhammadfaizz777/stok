@@ -140,5 +140,3 @@
 *D 3452* - rm3.9k geran
 *CDU 6655* - rm4.4k siap motor baru (no sahaja rm1.9k)
 *CDS 7733* - rm4.4k siap motor baru (no sahaja rm1.9k)
-
-*MEK 8481* - rm4.5k slip
