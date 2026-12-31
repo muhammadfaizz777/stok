@@ -71,7 +71,7 @@
 *TDK 2222* - rm8.5k slip
 *NEN 4444* - rm16.8k slip
 *CCR 4444* - rm9.9k siap motor (no sahaja rm7.9k)
-*JYG 4444* - rm10.4k siap motor baru (no sahaja rm7.9k)
+*JYG 4444* - rm11.4k siap motor baru (no sahaja rm7.9k)
 *JYQ 4444* - rm10.4k siap motor baru (no sahaja rm7.8k)
 
 *CFK 101* - rm3.9k slip
@@ -134,7 +134,7 @@
 *CFK 3000* - rm2.9k slip
 *SPB 4000* - rm2.5k slip
 *PSJ 5000* - rm2.5k slip
-*NEN 6000* - rm3.9k slip
+*NEN 6000* - rm3.5k slip
 *JL 6000 J* - rm2.5k slip
 *DFU 7000* - rm2.8k slip
 
