@@ -23,7 +23,6 @@
 *JCP 34* - rm11k siap motor baru (no sahaja rm8.5k)
 *JWQ 34* - rm11k siap motor baru (no sahaja rm8.5k)
 *SK 34 G* - rm8k siap motor baru (no sahaja rm5.5k)
-*VSD 35* - rm8.9k slip
 *VSD 38* - rm11.9k slip
 *TDK 41* - rm8.5k slip
 *VJG 42* - rm11k siap motor sm sport baru (no sahaja rm8.5k)
