@@ -60,7 +60,6 @@
 *SPB 97* - rm8.5k slip
 *DFU 98* - rm10.9k slip
 
-*DFN 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
 *BSR 444* - rm9.5k siap motor baru (no sahaja rm6.9k)
 *SJW 777* - rm18.9k slip
 *JB 888 J* - rm75.8k slip
