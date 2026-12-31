@@ -111,7 +111,6 @@
 *VSJ 606* - rm2.8k slip
 *VSK 616* - rm2.8k slip
 *SJV 636* - rm2.5k slip
-*SJS 646* - rm3.9k slip
 *JYM 646* - rm5.9k siap motor baru (no sahaja rm3.5k)
 *KGJ 676* - rm2.5k slip
 *DFU 696* - rm2.5k slip
