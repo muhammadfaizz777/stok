@@ -280,7 +280,7 @@ document.querySelectorAll('[data-lt]').forEach(b => b.addEventListener('click', 
 
 const DR = (id, v) => 'https://drive.google.com/thumbnail?id=' + id + '&sz=w2000' + (v ? '&v=' + encodeURIComponent(v) : '');
 let LTV = '';
-const LT = () => ['./list1-20270101-1245.jpg?v=ee5bc2f1', './list2-20261231-1103.jpg'];
+const LT = () => ['./list1-20270101-1245.jpg?v=d5c8e840', './list2-20261231-1103.jpg'];
 let WA = '';
 fetch('./wa.txt', {cache: 'no-cache'}).then(x => x.ok ? x.text() : '').then(t => { WA = t.trim(); }).catch(() => {});
 $('waCopy').addEventListener('click', () => WA ? clip(WA, 'List dah di-copy') : toast('List belum ada'));
