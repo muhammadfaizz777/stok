@@ -16,7 +16,6 @@
 *PGJ 24* - rm9.5k siap motor sm sport second (no sahaja rm8.5k)
 *NEN 25* - rm15.9k slip
 *VSK 30* - rm10.9k slip
-*BFU 31* - rm11.6k siap motor sm sport baru (no sahaja rm8.9k)
 *BJR 31* - rm12.2k siap motor sm sport baru (no sahaja rm9.5k)
 *SJW 32* - rm8.5k slip
 *ABS 34* - rm10.6k siap motor baru (no sahaja rm7.9k)
